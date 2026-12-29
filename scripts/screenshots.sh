@@ -3,7 +3,7 @@
 # For each one: prepare the window, press Return, go to MacBoost, click its window.
 set -uo pipefail
 cd "$(dirname "$0")/.."
-out="docs/screenshots"
+out="screenshots"
 mkdir -p "$out"
 
 shoot() {
@@ -27,16 +27,16 @@ shoot() {
 echo "App names in the list will be public. Hide any you do not want to show:"
 echo "right-click the item and choose \"Never show this again\"."
 
-shoot cleaner-light "Cleaner screen, English, Light appearance, after a scan"
-shoot cleaner-dark  "Cleaner screen, English, Dark appearance"
-shoot menu-bar      "Open the menu bar panel during the 5 seconds"
-shoot system        "System screen"
-shoot large-files   "Large files screen (check that no private file name is visible)"
-shoot persian       "Cleaner screen with the language set to Persian"
+shoot cleaner     "Cleaner screen, after a scan"
+shoot menu-bar    "Open the menu bar panel during the 5 seconds"
+shoot system      "System screen"
+shoot large-files "Large files screen (check that no private file name is visible)"
+shoot history     "History screen"
+shoot settings    "Settings screen"
 
 echo ""
 missing=0
-for name in cleaner-light cleaner-dark menu-bar system large-files persian; do
+for name in cleaner menu-bar system large-files history settings; do
   [ -f "$out/$name.png" ] || { echo "Missing: $out/$name.png"; missing=1; }
 done
 [ "$missing" = 0 ] && echo "All six screenshots are ready."
