@@ -1,0 +1,10 @@
+.DS_Store
+build/
+dist/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+_old_v1/
+*.zip
+check-log.txt
+Claude outputs/
