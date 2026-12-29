@@ -19,7 +19,7 @@ struct SafetyGuard: Sendable {
     /// Folders in ~/Library/Caches that hold state macOS does not like to lose.
     static let protectedCacheNames: Set<String> = [
         "com.apple.homekit", "com.apple.homed", "cloudkit", "com.apple.cloudkit",
-        "com.apple.cloudd", "com.apple.bird", "familycircle", "com.apple.familycircle",
+        "com.apple.cloudd", "com.apple.bird", "familycircle", "com.apple.familycircle", "familycircled",
         "com.apple.containermanagerd", "com.apple.tcc", "com.apple.findmy.fmipcore",
         "com.apple.findmy.fmfcore", "com.apple.ap.adprivacyd", "com.apple.passkit",
         "com.apple.keyboardservices", "passkit"
@@ -28,7 +28,7 @@ struct SafetyGuard: Sendable {
     /// Apple's folders whose names do not start with "com.apple.".
     static let appleNames: Set<String> = [
         "apple", "animoji", "askpermissiond", "colorsync", "coreduet", "crashreporter",
-        "desktop pictures", "diagnosticreports", "familycircle", "gamekit", "geoservices",
+        "desktop pictures", "diagnosticreports", "familycircle", "gamekit", "geoservices", "familycircled",
         "storekitagent"
     ]
 
