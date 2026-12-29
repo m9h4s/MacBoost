@@ -11,12 +11,9 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-218060?style=flat-square" alt="MIT license"></a>
 
 **[Download](../../releases/latest)** &nbsp;·&nbsp; [What it cleans](#what-it-cleans) &nbsp;·&nbsp; [Safety](#safety) &nbsp;·&nbsp; [Build](#build-from-source) &nbsp;·&nbsp; [فارسی](README.fa.md)
-<!-- SCREENSHOTS: remove this line and the matching end line once docs/screenshots has the images
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/cleaner-dark.png">
-  <img src="docs/screenshots/cleaner-light.png" alt="The Cleaner screen: caches grouped by type, each with a checkbox and its size" width="900">
-</picture>
-END SCREENSHOTS -->
+
+<img src="screenshots/cleaner.png" alt="The Cleaner screen: caches grouped by type, each with a checkbox and its size" width="900">
+
 </div>
 
 MacBoost lists the caches on your Mac, shows how much space each one takes, and tells you
@@ -33,20 +30,23 @@ works entirely offline.
 - **Large files.** Finds big files in the folders you choose and moves the ticked ones to the Trash.
 - **System overview.** CPU, memory pressure, swap, storage, network, battery health, and the apps using the most memory.
 - **Yours to adjust.** Light, dark or system appearance. English, or Persian with a full right-to-left layout.
-<!-- SCREENSHOTS: remove this line and the matching end line once docs/screenshots has the images
+
 ## Screenshots
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="docs/screenshots/menu-bar.png" alt="Menu bar panel with live gauges and quick cleaning" width="340"><br><sub>Quick clean from the menu bar</sub></td>
-    <td align="center" width="50%"><img src="docs/screenshots/system.png" alt="System screen"><br><sub>System overview</sub></td>
+    <td align="center" width="50%"><img src="screenshots/menu-bar.png" alt="Menu bar panel with live gauges and quick cleaning" width="340"><br><sub>Quick clean from the menu bar</sub></td>
+    <td align="center" width="50%"><img src="screenshots/system.png" alt="System screen with CPU, memory, storage, network, battery and uptime"><br><sub>System overview</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/large-files.png" alt="Large files screen"><br><sub>Large files</sub></td>
-    <td align="center"><img src="docs/screenshots/persian.png" alt="The Cleaner in Persian, laid out right to left"><br><sub>Persian, right to left</sub></td>
+    <td align="center" width="50%"><img src="screenshots/large-files.png" alt="Large files screen with a size filter and folders"><br><sub>Large files</sub></td>
+    <td align="center" width="50%"><img src="screenshots/history.png" alt="History screen showing the space freed so far"><br><sub>Cleaning history</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="screenshots/settings.png" alt="Settings screen with language, appearance and scanning options" width="450"><br><sub>Settings</sub></td>
   </tr>
 </table>
-END SCREENSHOTS -->
+
 ## Install
 
 1. Download `MacBoost.dmg` from the [latest release](../../releases/latest) and drag MacBoost to Applications.
