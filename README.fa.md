@@ -16,12 +16,7 @@
 
 </div>
 
-<!-- SCREENSHOTS: remove this line and the matching end line once docs/screenshots has the images
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/cleaner-dark.png">
-  <img src="docs/screenshots/cleaner-light.png" alt="صفحهٔ پاک‌سازی: کش‌ها گروه‌بندی شده‌اند و هرکدام چک‌باکس و حجم خودش را دارد" width="900">
-</picture>
-END SCREENSHOTS -->
+<img src="screenshots/cleaner.png" alt="صفحهٔ پاک‌سازی: کش‌ها گروه‌بندی شده‌اند و هرکدام چک‌باکس و حجم خودش را دارد" width="900">
 
 </div>
 
@@ -40,20 +35,21 @@ END SCREENSHOTS -->
 - **نمای کلی سیستم.** پردازنده، فشار حافظه، Swap، فضای ذخیره‌سازی، شبکه، سلامت باتری و برنامه‌هایی که بیشترین حافظه را مصرف می‌کنند.
 - **مطابق سلیقهٔ شما.** ظاهر روشن، تیره یا هماهنگ با سیستم. زبان انگلیسی، یا فارسی با چیدمان کامل راست‌به‌چپ.
 
-<!-- SCREENSHOTS: remove this line and the matching end line once docs/screenshots has the images
 ## اسکرین‌شات‌ها
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="docs/screenshots/menu-bar.png" alt="پنل نوار منو با نشانگرهای زنده و پاک‌سازی سریع" width="340"><br><sub>پاک‌سازی سریع از نوار منو</sub></td>
-    <td align="center" width="50%"><img src="docs/screenshots/system.png" alt="صفحهٔ سیستم"><br><sub>نمای کلی سیستم</sub></td>
+    <td align="center" width="50%"><img src="screenshots/menu-bar.png" alt="پنل نوار منو با نشانگرهای زنده و پاک‌سازی سریع" width="340"><br><sub>پاک‌سازی سریع از نوار منو</sub></td>
+    <td align="center" width="50%"><img src="screenshots/system.png" alt="صفحهٔ سیستم با پردازنده، حافظه، فضای ذخیره‌سازی، شبکه، باتری و زمان روشن بودن"><br><sub>نمای کلی سیستم</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/large-files.png" alt="صفحهٔ فایل‌های حجیم"><br><sub>فایل‌های حجیم</sub></td>
-    <td align="center"><img src="docs/screenshots/persian.png" alt="صفحهٔ پاک‌سازی به فارسی با چیدمان راست‌به‌چپ"><br><sub>فارسی، راست‌به‌چپ</sub></td>
+    <td align="center" width="50%"><img src="screenshots/large-files.png" alt="صفحهٔ فایل‌های حجیم با فیلتر حجم و پوشه‌ها"><br><sub>فایل‌های حجیم</sub></td>
+    <td align="center" width="50%"><img src="screenshots/history.png" alt="صفحهٔ تاریخچه با مجموع فضای آزادشده"><br><sub>تاریخچهٔ پاک‌سازی</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="screenshots/settings.png" alt="صفحهٔ تنظیمات با گزینه‌های زبان، ظاهر و اسکن" width="450"><br><sub>تنظیمات</sub></td>
   </tr>
 </table>
-END SCREENSHOTS -->
 
 ## نصب
 
